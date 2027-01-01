@@ -1,0 +1,10 @@
+{
+  "name": "Sandbox Linux",
+  "app_icon": "../logo.png",
+  "colors": "colors.json",
+  "mark": "mark.png",
+  "mark_vector": null,
+  "mark_dark": null,
+  "mark_dark_vector": null,
+  "mark_by_hand": false
+}
